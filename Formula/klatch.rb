@@ -8,23 +8,23 @@ class Klatch < Formula
   # hslee16/klatch (verify with `gh attestation verify`; see SECURITY.md in that repository).
   on_macos do
     on_arm do
-      url "https://github.com/hslee16/klatch/releases/download/v0.2.0a2/klatch-0.2.0-alpha.2-aarch64-apple-darwin.tar.gz"
-      sha256 "569d9ba5105172ae93e0f9cf821414a6de47cee4845e061779416b8324f4aec0"
+      url "https://github.com/hslee16/klatch/releases/download/v0.2.0a3/klatch-0.2.0-alpha.3-aarch64-apple-darwin.tar.gz"
+      sha256 "15e7eccd8e53024c3783a614c852b9805c6ce6db8ad2597c650a9e27218f16a7"
     end
     on_intel do
-      url "https://github.com/hslee16/klatch/releases/download/v0.2.0a2/klatch-0.2.0-alpha.2-x86_64-apple-darwin.tar.gz"
-      sha256 "65b833d5f15720988bb0b4bbee41894b684452fb6dbe15d02a39b8106afd1897"
+      url "https://github.com/hslee16/klatch/releases/download/v0.2.0a3/klatch-0.2.0-alpha.3-x86_64-apple-darwin.tar.gz"
+      sha256 "f58b92a8bd79d40c5b7d638ebbe8e6ffd4b755f36833191f685ed11d68af79d8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hslee16/klatch/releases/download/v0.2.0a2/klatch-0.2.0-alpha.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e4ccc096ffdade15ffa4ee513efd930ba8a91cd91525266555dba0c5365a0f65"
+      url "https://github.com/hslee16/klatch/releases/download/v0.2.0a3/klatch-0.2.0-alpha.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e2f6e5d23224a6b30bb42cc3683cff8378ee3f7fbcd0850d8e2363faab365bb4"
     end
     on_intel do
-      url "https://github.com/hslee16/klatch/releases/download/v0.2.0a2/klatch-0.2.0-alpha.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ff98d358c235e84c5e62cd7b2d3ab834477041c11c36588bbf074597fcda5214"
+      url "https://github.com/hslee16/klatch/releases/download/v0.2.0a3/klatch-0.2.0-alpha.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9a2fd24cc42147294e7804def8b1b6d13daf03e426f07a884d5c688721421a6c"
     end
   end
 
